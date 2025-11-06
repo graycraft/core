@@ -11,9 +11,11 @@ Constants and utilities to work with JavaScript standard global objects and prim
 - `RegExp`
 - `String`
 
-Currently under development, only `Math` and `Number` implemented.
+> [!NOTE]
+> Main intention of the library is researching and educational purposes. However, some constants and utilities might also become useful in a development.
 
-Subscribe and stay tuned for updates.
+> [!IMPORTANT]
+> Currently under heavy development, only `Date`, `Math`, `Number` and `RegExp` implemented. Subscribe and stay tuned for updates.
 
 ## Usage
 
